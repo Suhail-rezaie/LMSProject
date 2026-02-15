@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+pre code {
+  display: block;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+
+
+/* Modern Fancy Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Light mode track */
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #888; /* Scrollbar color */
+    border-radius: 10px;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555; /* Darker when hovered */
+  }
+  
+  /* Dark Mode Support */
+  .dark ::-webkit-scrollbar-track {
+    background: #1e293b; /* Dark mode track */
+  }
+  
+  .dark ::-webkit-scrollbar-thumb {
+    background: #4b5563; /* Dark mode scrollbar */
+  }
+  
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: #374151; /* Darker when hovered */
+  }
+  
+  
+  
+  
